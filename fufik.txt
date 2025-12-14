@@ -1,3 +1,9 @@
+MONSTERS
 Muf
 Poof
 Míratko
+PLANTS 
+
+OTHER SCARY STUFF
+
+FUFACI
